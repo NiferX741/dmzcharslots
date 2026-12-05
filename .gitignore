@@ -1,0 +1,6 @@
+.gradle/
+build/
+.run/
+.jdk/
+_gen_lang.py
+_tmp*.py
